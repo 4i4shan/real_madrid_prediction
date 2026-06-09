@@ -551,7 +551,7 @@ elif page == "Weakness Analysis":
                 return f"color:{GREEN};font-weight:600" if val>5 else (f"color:{RED};font-weight:600" if val<-5 else "")
             return ""
         st.dataframe(gap_df.style
-                     .applymap(color_gap, subset=["Gap %"])
+                     .map(color_gap, subset=["Gap %"])
                      .format({"Title Avg":"{:.3f}","Weak Avg":"{:.3f}","Gap":"{:+.3f}","Gap %":"{:+.1f}%"}),
                      use_container_width=True)
     with col2:
