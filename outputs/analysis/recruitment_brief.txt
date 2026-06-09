@@ -1,0 +1,40 @@
+=================================================================
+  REAL MADRID — RECRUITMENT BRIEF FOR 2026-27 SEASON
+  Based on statistical gaps vs 2021-22 & 2023-24 title seasons
+=================================================================
+
+─────────────────────────────────────────────────────────────────
+  POSITION NEEDED: FORWARD
+  Grade: Assists per 90 [C], +/- per 90 [D]
+
+  Target profile:
+    • Assists per 90               target ≥ 0.248  (current: 0.214, gap: +0.051)
+    • +/- per 90                   target ≥ 1.492  (current: 0.911, gap: +0.574)
+
+─────────────────────────────────────────────────────────────────
+  POSITION NEEDED: MIDFIELDER
+  Grade: Goals per 90 [D], +/- per 90 [D]
+
+  Target profile:
+    • Goals per 90                 target ≥ 0.122  (current: 0.142, gap: +0.097)
+    • +/- per 90                   target ≥ 1.590  (current: 1.124, gap: +0.422)
+
+─────────────────────────────────────────────────────────────────
+  POSITION NEEDED: DEFENDER
+  Grade: +/- per 90 [D], Goals per 90 (set pieces) [C], Crosses (FBs) [C]
+
+  Target profile:
+    • +/- per 90                   target ≥ 1.510  (current: 0.948, gap: +0.584)
+    • Goals per 90 (set pieces)    target ≥ 0.060  (current: 0.057, gap: +0.008)
+    • Crosses (FBs)                target ≥ 28.000  (current: 20.062, gap: +6.188)
+
+─────────────────────────────────────────────────────────────────
+  POSITION NEEDED: GOALKEEPER
+  Grade: Save % [C], Goals Against per 90 [D], +/- per 90 [D]
+
+  Target profile:
+    • Save %                       target ≥ 76.900  (current: 70.225, gap: +11.975)
+    • Goals Against per 90         target ≤ 0.784  (current: 0.978, gap: -0.402)
+    • +/- per 90                   target ≥ 1.614  (current: 1.068, gap: +0.772)
+
+=================================================================
