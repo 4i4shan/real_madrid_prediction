@@ -60,6 +60,10 @@ st.markdown(f"""
     font-family: 'Inter', sans-serif;
   }}
 
+  /* Hide Streamlit default header bar */
+  header[data-testid="stHeader"] {{ display: none !important; }}
+  .stAppDeployButton {{ display: none !important; }}
+
   /* Main background */
   .stApp {{ background-color: {BG_DARK}; color: {TXT_PRI}; }}
   .block-container {{ padding: 1.5rem 2rem 2rem 2rem; max-width: 100%; }}
